@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Meet the classes and learning community at Moja stránka.">
+    <title>Our Classes | Moja stránka</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+            --school-blue: #2457a7;
+            --school-navy: #173d78;
+            --page-bg: #f4f7fc;
+        }
+
+        body {
+            background: var(--page-bg);
+            color: #263449;
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        }
+
+        .navbar {
+            background: var(--school-navy);
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            letter-spacing: .02em;
+        }
+
+        .navbar .nav-link {
+            border-radius: .5rem;
+            color: rgba(255, 255, 255, .82);
+            transition: background-color .2s ease, color .2s ease;
+        }
+
+        .navbar .nav-link:hover,
+        .navbar .nav-link.active {
+            background: rgba(255, 255, 255, .14);
+            color: #fff;
+        }
+
+        .page-heading {
+            background: linear-gradient(135deg, #2457a7, #477fca);
+            color: #fff;
+        }
+
+        .page-heading p {
+            color: rgba(255, 255, 255, .85);
+            max-width: 42rem;
+        }
+
+        .class-card {
+            border: 0;
+            border-radius: 1rem;
+            box-shadow: 0 .5rem 1.5rem rgba(31, 57, 91, .1);
+            overflow: hidden;
+            transition: transform .22s ease, box-shadow .22s ease;
+        }
+
+        .class-card:hover {
+            box-shadow: 0 1rem 2rem rgba(31, 57, 91, .18);
+            transform: translateY(-6px);
+        }
+
+        .class-card img {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .class-card .card-body {
+            padding: 1.5rem;
+        }
+
+        .btn-school {
+            background: var(--school-blue);
+            border-color: var(--school-blue);
+            color: #fff;
+            transition: background-color .2s ease, border-color .2s ease, transform .2s ease;
+        }
+
+        .btn-school:hover,
+        .btn-school:focus-visible {
+            background: var(--school-navy);
+            border-color: var(--school-navy);
+            color: #fff;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            background: var(--school-navy);
+            color: rgba(255, 255, 255, .8);
+        }
+
+        footer a {
+            color: #fff;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition-duration: .01ms !important;
+            }
+        }
+    </style>
+</head>
+<body class="classes-page">
+    <!-- Responsive navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark site-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Moja stránka</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation"
+                aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavigation">
+                <ul class="navbar-nav ms-auto gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Domov</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeria.html">Galéria</a></li>
+                    <li class="nav-item"><a class="nav-link aktivna active" aria-current="page" href="triedy.html">Triedy</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontakt.html">Kontakt</a></li>
+                    <li class="nav-item"><a class="nav-link" href="formular.html">Formulár</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tabulka.html">Tabuľka</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page introduction -->
+    <header class="page-heading py-5">
+        <div class="container py-3 py-lg-4">
+            <p class="text-uppercase fw-semibold small mb-2">Learn, grow, and explore</p>
+            <h1 class="display-4 fw-bold mb-3">Our Classes</h1>
+            <p class="lead mb-0">Discover welcoming classrooms where curiosity is encouraged and every student can thrive.</p>
+        </div>
+    </header>
+
+    <!-- Class cards -->
+    <main class="container py-5">
+        <div class="row g-4">
+            <div class="col-sm-6 col-lg-4">
+                <article class="card class-card h-100">
+                    <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                        class="card-img-top" alt="Young students learning together in class" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h4 card-title">Class 1A</h2>
+                        <p class="card-text text-secondary">A friendly first step into school, full of stories, new friendships, and hands-on discoveries.</p>
+                        <a class="btn btn-school rounded-pill mt-auto align-self-start px-4" href="#contact"
+                            aria-label="More information about Class 1A">More Information</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <article class="card class-card h-100">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                        class="card-img-top" alt="Teacher helping students in a bright classroom" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h4 card-title">Class 2A</h2>
+                        <p class="card-text text-secondary">Building confidence in reading, numbers, and teamwork through engaging everyday lessons.</p>
+                        <a class="btn btn-school rounded-pill mt-auto align-self-start px-4" href="#contact"
+                            aria-label="More information about Class 2A">More Information</a>
+                    </div>
+                </article>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <article class="card class-card h-100">
+                    <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&amp;fit=crop&amp;w=900&amp;q=85"
+                        class="card-img-top" alt="Students raising their hands in class" loading="lazy">
+                    <div class="card-body d-flex flex-column">
+                        <h2 class="h4 card-title">Class 3A</h2>
+                        <p class="card-text text-secondary">A curious, creative class where students ask questions, share ideas, and learn by doing.</p>
+                        <a class="btn btn-school rounded-pill mt-auto align-self-start px-4" href="#contact"
+                            aria-label="More information about Class 3A">More Information</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer and contact destination for class information links -->
+    <footer id="contact" class="py-4 mt-2">
+        <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-center text-sm-start">
+            <p class="mb-0">© 2026 Moja webová stránka</p>
+            <p class="mb-0">Questions about a class? <a href="kontakt.html">Get in touch</a>.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Galéria | Moja stránka</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <h1>Moja galéria</h1>
+        <p>Vitajte v mojej galérii obrázkov</p>
+    </div>
+</header>
+
+<nav class="navbar navbar-expand-lg navbar-dark site-navbar">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Moja stránka</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation"
+            aria-controls="mainNavigation" aria-expanded="false" aria-label="Otvoriť navigáciu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavigation">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a href="index.html" class="nav-link">Domov</a></li>
+                <li class="nav-item"><a href="galeria.html" class="nav-link aktivna active" aria-current="page">Galéria</a></li>
+                <li class="nav-item"><a href="triedy.html" class="nav-link">Triedy</a></li>
+                <li class="nav-item"><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+                <li class="nav-item"><a href="formular.html" class="nav-link">Formulár</a></li>
+                <li class="nav-item"><a href="tabulka.html" class="nav-link">Tabuľka</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container py-4">
+    <h2 class="mb-4">Moje fotografie</h2>
+
+    <div class="galeria row g-3">
+
+        <div class="col-12 col-sm-6 col-lg-3">
+            <img class="img-fluid"
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+                alt="Príroda"
+                onclick="zobraz(this)"
+            >
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+            <img class="img-fluid"
+                src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+                alt="Jazero v horách"
+                onclick="zobraz(this)"
+            >
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+            <img class="img-fluid"
+                src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600"
+                alt="More a pláž"
+                onclick="zobraz(this)"
+            >
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+            <img class="img-fluid"
+                src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?w=600"
+                alt="Zelený les"
+                onclick="zobraz(this)"
+            >
+        </div>
+
+    </div>
+
+    <p>
+        Chcete mi napísať?
+        <a href="formular.html" class="tlacidlo btn btn-primary">
+            Vyplniť formulár
+        </a>
+    </p>
+
+    <p>
+        Pozrite si aj moju tabuľku:
+        <a href="tabulka.html" class="tlacidlo btn btn-primary">
+            Otvoriť tabuľku
+        </a>
+    </p>
+
+</main>
+
+<div id="modal" onclick="this.style.display='none'">
+    <img id="velky" alt="Zväčšená fotografia">
+</div>
+
+<footer class="py-3">
+    <div class="container">
+        <p class="mb-0">© 2026 Moja webová stránka</p>
+    </div>
+</footer>
+
+<script>
+    function zobraz(obrazok) {
+        document.getElementById("velky").src = obrazok.src;
+        document.getElementById("modal").style.display = "flex";
+    }
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,300 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e8f0fe;
+    color: #333;
+}
+
+/* Hlavička */
+header {
+    background: #2457a7;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* Menu */
+nav {
+    background: #173d78;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 12px 16px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.aktivna {
+    background: #4b83d1;
+}
+
+/* Obsah */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.uvod, .kontakt, .formular, .tabulka {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #0002;
+    margin: auto;
+}
+
+h2 {
+    color: #2457a7;
+}
+
+/* Tlačidlá */
+.tlacidlo, button {
+    display: inline-block;
+    background: #2457a7;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    margin: 8px 4px;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tlacidlo:hover, button:hover {
+    background: #173d78;
+    transform: translateY(-2px);
+}
+
+/* Galéria */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.galeria img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.galeria img:hover {
+    transform: scale(1.04);
+}
+
+/* Zväčšená fotografia */
+#modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #000e;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+#velky {
+    max-width: 90%;
+    max-height: 90%;
+    border-radius: 12px;
+}
+
+/* Formulár */
+.formular {
+    max-width: 600px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* Tabuľka */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 13px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #2457a7;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #e8f0fe;
+}
+
+/* Pätička */
+footer {
+    background: #173d78;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Mobil */
+@media (max-width: 600px) {
+    nav a {
+        padding: 9px;
+    }
+
+    .uvod, .kontakt, .formular, .tabulka {
+        padding: 18px;
+    }
+}
+
+/* Bootstrap navbar integration */
+.site-navbar {
+    background: #173d78;
+    padding: 8px 0;
+    text-align: left;
+}
+
+.site-navbar .navbar-brand {
+    color: white;
+    font-weight: 700;
+}
+
+.site-navbar .nav-link {
+    border-radius: 8px;
+    color: white;
+    display: block;
+    padding: 10px 14px;
+    transition: background-color 0.3s;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active {
+    background: #4b83d1;
+    color: white;
+}
+
+.site-navbar .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.55);
+}
+
+.site-navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.25);
+}
+
+/* Keep the class page's existing design while sharing the project stylesheet. */
+.classes-page {
+    background: #f4f7fc;
+    color: #263449;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.classes-page .site-navbar,
+.classes-page footer {
+    background: #173d78;
+}
+
+.classes-page .site-navbar .navbar-brand {
+    letter-spacing: 0.02em;
+}
+
+.classes-page .site-navbar .nav-link {
+    border-radius: 0.5rem;
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.classes-page .site-navbar .nav-link:hover,
+.classes-page .site-navbar .nav-link.active {
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+}
+
+.classes-page .page-heading {
+    background: linear-gradient(135deg, #2457a7, #477fca);
+    color: #fff;
+}
+
+.classes-page .page-heading p {
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 42rem;
+}
+
+.classes-page .class-card {
+    border: 0;
+    border-radius: 1rem;
+    box-shadow: 0 0.5rem 1.5rem rgba(31, 57, 91, 0.1);
+    overflow: hidden;
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.classes-page .class-card:hover {
+    box-shadow: 0 1rem 2rem rgba(31, 57, 91, 0.18);
+    transform: translateY(-6px);
+}
+
+.classes-page .class-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.classes-page .class-card .card-body {
+    padding: 1.5rem;
+}
+
+.classes-page .btn-school {
+    background: #2457a7;
+    border-color: #2457a7;
+    color: #fff;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.classes-page .btn-school:hover,
+.classes-page .btn-school:focus-visible {
+    background: #173d78;
+    border-color: #173d78;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.classes-page footer {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.classes-page footer a {
+    color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .classes-page *,
+    .classes-page *::before,
+    .classes-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+

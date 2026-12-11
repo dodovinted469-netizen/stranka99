@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tabuľka | Moja stránka</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .tabulka {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            margin-top: 20px;
+            box-shadow: 0 4px 15px #0000000d;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .tabulka th,
+        .tabulka td {
+            padding: 15px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        .tabulka th {
+            background: #35355b;
+            color: white;
+        }
+
+        .tabulka tr:nth-child(even) {
+            background: #f2f4f8;
+        }
+
+        .tabulka tr:hover {
+            background: #e1e5f2;
+        }
+
+        @media (max-width: 600px) {
+            .tabulka th,
+            .tabulka td {
+                padding: 8px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <div class="container">
+        <h1>Moja tabuľka</h1>
+        <p>Prehľad mojich obľúbených miest</p>
+    </div>
+</header>
+
+<nav class="navbar navbar-expand-lg navbar-dark site-navbar">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Moja stránka</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation"
+            aria-controls="mainNavigation" aria-expanded="false" aria-label="Otvoriť navigáciu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavigation">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a href="index.html" class="nav-link">Domov</a></li>
+                <li class="nav-item"><a href="galeria.html" class="nav-link">Galéria</a></li>
+                <li class="nav-item"><a href="triedy.html" class="nav-link">Triedy</a></li>
+                <li class="nav-item"><a href="kontakt.html" class="nav-link">Kontakt</a></li>
+                <li class="nav-item"><a href="formular.html" class="nav-link">Formulár</a></li>
+                <li class="nav-item"><a href="tabulka.html" class="nav-link aktivna active" aria-current="page">Tabuľka</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container py-4">
+    <h2 class="mb-4">Obľúbené miesta</h2>
+
+    <div class="table-responsive">
+    <table class="tabulka table table-striped table-hover align-middle">
+        <thead>
+            <tr>
+                <th>Číslo</th>
+                <th>Mesto</th>
+                <th>Krajina</th>
+                <th>Počet obyvateľov (približne)</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Bratislava</td>
+                <td>Slovensko</td>
+                <td>480 000</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Praha</td>
+                <td>Česko</td>
+                <td>1 400 000</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Viedeň</td>
+                <td>Rakúsko</td>
+                <td>2 000 000</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Budapešť</td>
+                <td>Maďarsko</td>
+                <td>1 700 000</td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>Rím</td>
+                <td>Taliansko</td>
+                <td>2 750 000</td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+
+    <p style="text-align: center; margin-top: 25px;">
+
+        <a href="kontakt.html" class="tlacidlo btn btn-primary">
+            Kontaktovať ma
+        </a>
+
+        <a href="formular.html" class="tlacidlo btn btn-primary">
+            Vyplniť formulár
+        </a>
+
+    </p>
+
+</main>
+
+<footer class="py-3">
+    <div class="container">
+        <p class="mb-0">© 2026 Moja webová stránka</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
